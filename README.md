@@ -2,7 +2,7 @@
 
 ## 🤖 Chatbot Features Added
 
-Your NEXUS-AI platform now includes an intelligent chatbot assistant with the following features:
+Our NEXUS-AI platform now includes an intelligent chatbot assistant with the following features:
 
 ### Features:
 ✨ **Floating Chat Widget** - A modern, animated chat bubble in the bottom-right corner
@@ -170,3 +170,4 @@ If you need to enhance the chatbot further, you can:
 - [ ] Test the chatbot by clicking the 💬 button
 
 Enjoy your enhanced NEXUS-AI platform! 🚀
+
