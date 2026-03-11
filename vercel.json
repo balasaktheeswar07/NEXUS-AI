@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "sdghacks/server.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "sdghacks/server.js"
+    },
+    {
+      "src": "/(.+)",
+      "dest": "sdghacks/server.js"
+    },
+    {
+      "src": "/",
+      "dest": "sdghacks/server.js"
+    }
+  ]
+}
